@@ -1,0 +1,87 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=29mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\C}{\mathbf C}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Sat}{\operatorname{Sat}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\IC}{\operatorname{IC}}
+
+\title{Integral Cohomology and Modular Decomposition\\
+  for the Theta Divisor of a Cubic Threefold}
+\author{Tavis Rudd\thanks{\texttt{tavisrudd@damnsimple.com}}}
+\date{August 2026}
+\hypersetup{
+  pdftitle={Integral Cohomology and Modular Decomposition for the Theta Divisor of a Cubic Threefold},
+  pdfauthor={Tavis Rudd},
+  pdfsubject={Integral cohomology and modular decomposition for the cubic-threefold theta divisor},
+  pdfkeywords={cubic threefold, intermediate Jacobian, theta divisor,
+    intersection cohomology, symplectic lattice, Fano surface}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let \(\Theta\) be the theta divisor of the intermediate Jacobian of a
+smooth complex cubic threefold, and let
+\(\sigma:M=\operatorname{Bl}_0\Theta\to\Theta\) be its resolution.  We
+compute the integral middle lattice \(IH^3(\Theta,\Z)\): it is free of rank
+\(130\), and its Lefschetz saturation quotient is \((\Z/2)^{10}\).  The
+Fano difference map identifies the glue and its dual escape lattice.  We
+determine \(R\sigma_*\Z_M[4]\), split off two
+point objects over \(\Z\) and prove that the residual perverse factor has
+central map \(\Z\xrightarrow{-3}\Z\).  It acquires a third point summand
+after inverting three, but none integrally; modulo three it becomes
+length-three uniserial.  Finally, we lift the local order-three
+link class to an infinite-order Fano class and prove that ordinary and
+intersection cohomology agree in degrees at least four.  The factor three
+also forces relative hard Lefschetz to fail modulo three.
+\end{abstract}
+
+\noindent\textbf{Keywords.} Cubic threefold; intermediate Jacobian; theta
+divisor; intersection cohomology; symplectic lattice; Fano surface.
+
+\input{sections/01-introduction}
+\input{sections/02-topology}
+\input{sections/03-lattice}
+\input{sections/04-glue}
+\input{sections/05-duality}
+\input{sections/06-intersection}
+\input{sections/07-integral-decomposition}
+
+\section*{AI assistance disclosure}
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted with
+proof exploration, literature research, exact computation, verification,
+and manuscript drafting and revision. The author checked the resulting
+arguments, computations, code, and cited sources, reviewed and edited all
+AI-assisted material, and assumes responsibility for all content.
+
+\begingroup
+\small
+\bibliographystyle{alpha}
+\bibliography{refs}
+\endgroup
+
+\end{document}

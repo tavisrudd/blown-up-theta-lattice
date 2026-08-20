@@ -1,0 +1,189 @@
+{
+  "excluded_path_count": 2,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "exporter_blob": "bc16a3f02957af1342e19dfe7fad78e003d8c5dc",
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 738,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [
+        {
+          "expected_count": 1,
+          "new": ".PHONY: all check manuscript warnings clean distclean",
+          "old": ".PHONY: all check lint manuscript warnings clean distclean",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "all: manuscript\n\ncheck: manuscript warnings",
+          "old": "all: lint manuscript\n\ncheck: lint manuscript warnings",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "",
+          "old": "lint:\n\t$(PYTHON) ../scripts/lint_tex_spacing.py $(SOURCE) sections/*.tex\n\n",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "manuscript: $(SOURCE) sections/*.tex refs.bib\n",
+          "old": "manuscript: $(SOURCE) sections/*.tex refs.bib\n\t$(PYTHON) ../scripts/lint_tex_spacing.py $(SOURCE) sections/*.tex\n",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        }
+      ],
+      "role": "support",
+      "sha256": "d050608b4a361265c8d3008eb5bce3b6ed0f143bbda53093c20d2b4c3e505223",
+      "source_blob": "fc6f6b269e50340b8d254d3d4489ec115566eedb"
+    },
+    {
+      "bytes": 303,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "bf40b76265ce4e9438ada91072fb8d1577c825bca09c9783c9dd737983f10cc9",
+      "source_blob": null
+    },
+    {
+      "bytes": 1163,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d5aa0a6db2dbaf8b6a9798aba42646bd8412e5ba7e1269c506d1cc56d113bc44",
+      "source_blob": "b282f9387210bcae26f5a41c7f5a73f346df9104"
+    },
+    {
+      "bytes": 118208,
+      "mode": "100644",
+      "path": "blown_up_theta_lattice.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "98b8669dce44baa12f5bf21235d32a6aa850a50b9daf622aa5790ea90288d655",
+      "source_blob": "f3bff83b87539df98617c61038cc01eb505febb8"
+    },
+    {
+      "bytes": 3279,
+      "mode": "100644",
+      "path": "blown_up_theta_lattice.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "9e6fe75f92d5a5a4348ce6a2fec94814b0231073bb8159460ef797e6f74a27e6",
+      "source_blob": "3987dd5466251f7f98950dd1b4a392763160b3a0"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 664,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "28b038d145a21af5c3f270512c99eefc15d5d663a25d4e674129f3825e0026c0",
+      "source_blob": "4b3972a6068da2e657e7e0ef107714864b93fe0d"
+    },
+    {
+      "bytes": 2951,
+      "mode": "100644",
+      "path": "refs.bib",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "70ee1e2b6b180a9da4ff51faba844a03848e0f1d31e3b494acffdfa6fe23daf7",
+      "source_blob": "2a84695226f1675dab006649dfff228e5bc2b973"
+    },
+    {
+      "bytes": 7879,
+      "mode": "100644",
+      "path": "sections/01-introduction.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "8b21c7f17e8284aacd39a8d60ff04c9c6d32bc702f8df4d15de3e30a22fa7804",
+      "source_blob": "b30dbf3e0241d11ed4e8c899ebfa6edcbb31757e"
+    },
+    {
+      "bytes": 2954,
+      "mode": "100644",
+      "path": "sections/02-topology.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "8f258ea34a1d4acc75c9e2087118ab4870da619b59d0082753c4a551b9690a01",
+      "source_blob": "8f60ae966d84b8139e4946b9e14d5c1196162e26"
+    },
+    {
+      "bytes": 3897,
+      "mode": "100644",
+      "path": "sections/03-lattice.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "f292950ba34bd4cdbbfe4ea5bf5428188e0cf78430fe049a08acb78677d11554",
+      "source_blob": "cccb1a5550ea2a81e3ac6ca9c46e1165f2ac4819"
+    },
+    {
+      "bytes": 5429,
+      "mode": "100644",
+      "path": "sections/04-glue.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "2d90f59783506284f474110103c4f992f3f26ca424da141bf44aecada74ec27d",
+      "source_blob": "d97f4653f302f8f85709f57f20e949b497324515"
+    },
+    {
+      "bytes": 2425,
+      "mode": "100644",
+      "path": "sections/05-duality.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "7ec969a529a4833b64a70168da7ea15a36e433e03a0355272e8a3510524c9652",
+      "source_blob": "e8bd406296dbadf9896eadd369efaf3c8f7b1434"
+    },
+    {
+      "bytes": 2282,
+      "mode": "100644",
+      "path": "sections/06-intersection.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "3c8f0f3c4c1e06896fdad79cfe4f43306c230eb7c4f962917fd05d2905c3f0ea",
+      "source_blob": "aaf9777c1905036e53505de93996f4e80af09e92"
+    },
+    {
+      "bytes": 8248,
+      "mode": "100644",
+      "path": "sections/07-integral-decomposition.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "11a6590ba29fc870b91556eab792cf0ef12af99ae9d20f63dc4648677f2302b3",
+      "source_blob": "71c24a72f2cb944ae1636f8ca3c0d288396813f5"
+    }
+  ],
+  "github": "tavisrudd/blown-up-theta-lattice",
+  "main_sources": [
+    "blown_up_theta_lattice.tex"
+  ],
+  "manifest_self_excluded": true,
+  "paper_ids": [
+    "blown_up_theta_lattice"
+  ],
+  "paper_registry_sha256": "4dee27544ed828e489bbb60de9a657d14109e187a7f0520bc045c0b630c58bcd",
+  "release_output_policy": "immutable-source",
+  "repository": "blown-up-theta-lattice",
+  "repository_map_sha256": "f1f84c146753121af1e07b66411e7fbfe2c9ddb995b3310bad1ffd879573e65e",
+  "schema_version": 1,
+  "source_commit": "2ad8321e8fc9f8e919809f7740689c8bb128276a"
+}
