@@ -13,6 +13,15 @@
       "source_blob": null
     },
     {
+      "bytes": 1635,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "b9f850504c81d1121b810665fcbd80f2dd286a549845b160cd1471731605f468",
+      "source_blob": "ad12db0d8055cfd5821c95dae0d27d88beea12a4"
+    },
+    {
       "bytes": 738,
       "mode": "100644",
       "path": "Makefile",
@@ -51,7 +60,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "bf40b76265ce4e9438ada91072fb8d1577c825bca09c9783c9dd737983f10cc9",
+      "sha256": "7c4ee44688dafedafe075c5d45c7e13e11600a9013512a8dc32a0c69757c830d",
       "source_blob": null
     },
     {
@@ -185,5 +194,5 @@
   "repository": "blown-up-theta-lattice",
   "repository_map_sha256": "f1f84c146753121af1e07b66411e7fbfe2c9ddb995b3310bad1ffd879573e65e",
   "schema_version": 1,
-  "source_commit": "2ad8321e8fc9f8e919809f7740689c8bb128276a"
+  "source_commit": "1147e1dcc510cc67921d99588a4514b6d8f9dd08"
 }
