@@ -60,7 +60,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "94434f656857618f500162fefcdd664cea25cf9fa97f8d336701fb7914ccd032",
+      "sha256": "b3dfb71c1d57dbf5b05d70ea8f1c7ecc647780ebcf85df12989b18f66934718a",
       "source_blob": null
     },
     {
@@ -69,8 +69,8 @@
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "4429df6ff8f4d7b89e1a2f8d73b65cf95aad2eed44cb8f0c100ee53703348107",
-      "source_blob": "5a28e8dab671b18284f51884e7049a4f9dd59bb9"
+      "sha256": "3773bb27b9b97c52db4b1650fc832bd70ff78be2479eda819b0a5f7576bf33f8",
+      "source_blob": "89120ecfa645fada9db25a3fea14fbe41aef8672"
     },
     {
       "bytes": 118208,
@@ -189,10 +189,10 @@
   "paper_ids": [
     "blown_up_theta_lattice"
   ],
-  "paper_registry_sha256": "4dee27544ed828e489bbb60de9a657d14109e187a7f0520bc045c0b630c58bcd",
+  "paper_registry_sha256": "98e59703c9318cd0e89d51dac9c0208ff5bce00f6f755da6f4ddcc9b9fd582d1",
   "release_output_policy": "immutable-source",
   "repository": "blown-up-theta-lattice",
-  "repository_map_sha256": "f1f84c146753121af1e07b66411e7fbfe2c9ddb995b3310bad1ffd879573e65e",
+  "repository_map_sha256": "3e4d1fdaa2b00ebcf7153632b1c0eda21bbccd42027625a3475f23868ab87e86",
   "schema_version": 1,
-  "source_commit": "e47476c9a6adb65f3b01b7ca112b2fc5e9958d2e"
+  "source_commit": "92f9edc523bfebb8f965e6bf478739a70b0c58c7"
 }
