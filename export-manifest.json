@@ -1,8 +1,8 @@
 {
+  "content_sha256": "d412a24c834f02f635fa18f1a8a164edc1cbb69fa50532136251a7cd0db3a639",
   "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
-  "exporter_blob": "bc16a3f02957af1342e19dfe7fad78e003d8c5dc",
   "files": [
     {
       "bytes": 108,
@@ -56,21 +56,21 @@
       "source_blob": "fc6f6b269e50340b8d254d3d4489ec115566eedb"
     },
     {
-      "bytes": 303,
+      "bytes": 508,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "b3dfb71c1d57dbf5b05d70ea8f1c7ecc647780ebcf85df12989b18f66934718a",
+      "sha256": "0a12294a8b37d478036051253a2101d6cf5be06515f265e815c139c6ebca87c0",
       "source_blob": null
     },
     {
-      "bytes": 1339,
+      "bytes": 1791,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "3773bb27b9b97c52db4b1650fc832bd70ff78be2479eda819b0a5f7576bf33f8",
-      "source_blob": "89120ecfa645fada9db25a3fea14fbe41aef8672"
+      "sha256": "d7b19bbc088bb139e831d3a9d8b7100a68698772ee1fc22355b0e904093ad7d1",
+      "source_blob": "d36d6cf092c5f47fe1061b66832c953c269f243e"
     },
     {
       "bytes": 118208,
@@ -186,13 +186,6 @@
     "blown_up_theta_lattice.tex"
   ],
   "manifest_self_excluded": true,
-  "paper_ids": [
-    "blown_up_theta_lattice"
-  ],
-  "paper_registry_sha256": "98e59703c9318cd0e89d51dac9c0208ff5bce00f6f755da6f4ddcc9b9fd582d1",
-  "release_output_policy": "immutable-source",
   "repository": "blown-up-theta-lattice",
-  "repository_map_sha256": "3e4d1fdaa2b00ebcf7153632b1c0eda21bbccd42027625a3475f23868ab87e86",
-  "schema_version": 1,
-  "source_commit": "92f9edc523bfebb8f965e6bf478739a70b0c58c7"
+  "schema_version": 1
 }
