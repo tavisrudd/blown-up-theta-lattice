@@ -1,5 +1,5 @@
 {
-  "content_sha256": "284a3fd1e3ad2be3b0c14713c4ade971943eb6a85f54d0350954e4b2887961dc",
+  "content_sha256": "d69bc0aec08b29c7543ca6b1485eb798f3df9b9ccaa7368ebf3d877ccdb72506",
   "excluded_path_count": 5,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -30,7 +30,7 @@
       "source_blob": "ad12db0d8055cfd5821c95dae0d27d88beea12a4"
     },
     {
-      "bytes": 738,
+      "bytes": 843,
       "mode": "100644",
       "path": "Makefile",
       "rewrites": [
@@ -60,15 +60,15 @@
         }
       ],
       "role": "support",
-      "sha256": "d050608b4a361265c8d3008eb5bce3b6ed0f143bbda53093c20d2b4c3e505223",
-      "source_blob": "fc6f6b269e50340b8d254d3d4489ec115566eedb"
+      "sha256": "c0914392158bfade902e460584c5fd6792e0e35633316c6d9f123a8acf99ab10",
+      "source_blob": "4ed3ab717ed39aa6bdd3ef5b528c07fe6551c2d9"
     },
     {
       "bytes": 387,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "24121f1bae4ab05be312115879e7bfb1c5917b74c0a779c5393967e21f05af04",
+      "sha256": "021f779a0bf93345fd0d857df71fde20132ed24f2d3bc31b2c77ead767828e03",
       "source_blob": null
     },
     {
@@ -97,24 +97,6 @@
       "role": "manuscript-source",
       "sha256": "fc663588f75c7b37e93f813ac82cec3ef28280d1316552cc25bfcb1a90a52892",
       "source_blob": "1cbcbab39d0086416eaadcf431ce89718274bed4"
-    },
-    {
-      "bytes": 567,
-      "mode": "100644",
-      "path": "flake.lock",
-      "rewrites": [],
-      "role": "support",
-      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
-      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
-    },
-    {
-      "bytes": 664,
-      "mode": "100644",
-      "path": "flake.nix",
-      "rewrites": [],
-      "role": "support",
-      "sha256": "28b038d145a21af5c3f270512c99eefc15d5d663a25d4e674129f3825e0026c0",
-      "source_blob": "4b3972a6068da2e657e7e0ef107714864b93fe0d"
     },
     {
       "bytes": 735,
@@ -250,6 +232,24 @@
       "role": "figure",
       "sha256": "25b40b35960ca35b845055f29b36f4f57e0e0cdfd92ca769e315fa94274b8b81",
       "source_blob": "853c3249eb24b1e8f352f50c97e1f6fd200d5769"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "toolchain/flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 664,
+      "mode": "100644",
+      "path": "toolchain/flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "28b038d145a21af5c3f270512c99eefc15d5d663a25d4e674129f3825e0026c0",
+      "source_blob": "4b3972a6068da2e657e7e0ef107714864b93fe0d"
     }
   ],
   "github": "tavisrudd/blown-up-theta-lattice",
