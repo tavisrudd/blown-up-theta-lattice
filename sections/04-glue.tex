@@ -1,4 +1,4 @@
-\section{The Fano surface and the geometric glue}\label{sec:geometric-glue}
+\section{The Fano surface and the geometric glue}\label{sec:geometric-glue}\ReaderPartOf{thm:main-lattice}\ReaderCites{ClemensGriffiths,BeauvilleTheta}
 
 Let \(F\) be the Fano surface of lines on \(X\), and let
 \(a:F\hookrightarrow J\) be its Albanese embedding.  The difference map
@@ -32,7 +32,7 @@ pairings is therefore an isomorphism
 \begin{equation}\label{eq:cylinder-adjoint}
  p_*\pi^*:H^3(F,\Z)/\operatorname{tors}
  \xrightarrow{\sim}H^3(X,\Z).
-\end{equation}
+\end{equation}\ReaderCites{ClemensGriffiths}
 
 \begin{lemma}[Clean exceptional restriction]\label{lem:clean-base-change}
 For \(T\in H^*(F\times F,\Z)\),
@@ -41,7 +41,7 @@ For \(T\in H^*(F\times F,\Z)\),
  \qquad
  b_*q_*\mu^*T=\psi_*T.
 \end{equation}
-\end{lemma}
+\end{lemma}\ReaderCites{ClemensGriffiths,BeauvilleTheta}
 
 \begin{proof}
 The equality \(\psi^{-1}(0)=\Delta\) follows from injectivity of the
@@ -84,14 +84,14 @@ pairing is unimodular, which proves the identity.
 \end{proof}
 
 For \(\beta\in H^3(F,\Z)/\operatorname{tors}\), put
-\(\xi=a_*\beta\in H^9(J,\Z)\).  The Albanese isomorphism, Poincare duality,
+\(\xi=a_*\beta\in H^9(J,\Z)\).  The Albanese isomorphism, Poincar\'e duality,
 and the principal polarization identify \(\beta\mapsto y(\xi)\) with an
 integral isomorphism from the free part of \(H^3(F,\Z)\) to \(\Lambda\).
 Combining it with the inverse of \eqref{eq:cylinder-adjoint}, and absorbing
 the global sign, defines the isomorphism
 \(y:H^3(X,\Z)\to\Lambda\) used in the introduction.
 
-\begin{proposition}[Endpoint lifts]\label{prop:endpoint-lifts}
+\begin{proposition}[Endpoint lifts]\label{prop:endpoint-lifts}\uses{eq:cylinder-adjoint}
 For every \(\gamma\in H^3(X,\Z)\), there is
 \(u_\gamma\in H^3(M,\Z)\) such that
 \begin{equation}\label{eq:endpoint-lift}
@@ -100,7 +100,7 @@ For every \(\gamma\in H^3(X,\Z)\), there is
  b_*u_\gamma=\theta^{[2]}\wedge y(\gamma).
 \end{equation}
 The common choice of sign is included in the definition of \(y\).
-\end{proposition}
+\end{proposition}\ReaderCites{ClemensGriffiths,BeauvilleTheta}
 
 \begin{proof}
 Choose \(\beta\) with \(p_*\pi^*\beta=\gamma\), and take
@@ -112,10 +112,10 @@ restriction.  Since the difference map is addition composed with
  \psi_*(\beta\otimes1)=(-1)^*(a_*\beta)\star[F].
 \]
 Now \([F]=\theta^{[3]}\), and
-Lemma~\ref{lem:pontryagin-endpoint} gives the second identity.
+Lemma~\ref{lem:pontryagin-endpoint} gives the second identity.\uses{lem:clean-base-change,lem:pontryagin-endpoint,eq:cylinder-adjoint}
 \end{proof}
 
-Proposition~\ref{prop:endpoint-lifts} completes the proof of surjectivity in
+\ReaderScope{proof-thm:main-lattice}{Completion of the proof}Proposition~\ref{prop:endpoint-lifts} completes the proof of surjectivity in
 Proposition~\ref{prop:topological-exact}.  Choose a basis of \(H^3(X,\Z)\)
 and the corresponding lifts.  Together with
 \(b^*\bigwedge^3\Lambda\), they form a basis of \(H^3(M,\Z)\).  Their
@@ -133,4 +133,4 @@ in Section~\ref{sec:lattice}.  Changing a lift of \(\gamma\) adds
 \(b^*\alpha\), hence changes its pushforward by \(L\alpha\).  Equation
 \eqref{eq:endpoint-lift} and the isomorphism \eqref{eq:tau-isomorphism} now
 give exactly the fibre product \eqref{eq:main-fibre-product}.  This proves
-Theorem~\ref{thm:main-lattice}.
+Theorem~\ref{thm:main-lattice}.\proves{thm:main-lattice}\uses{prop:topological-exact,prop:endpoint-lifts,thm:symplectic-saturation,eq:tau-isomorphism}\ReaderScopeEnd

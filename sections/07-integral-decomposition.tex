@@ -1,6 +1,6 @@
-\section{The integral decomposition complex}\label{sec:integral-decomposition}
+\section{The integral decomposition complex}\label{sec:integral-decomposition}\ReaderPartOf{thm:integral-decomposition}
 
-Let \(i:\{0\}\hookrightarrow\Theta\).  Proper base change and Thom
+\ReaderScope{proof-thm:integral-decomposition}{Proof}Let \(i:\{0\}\hookrightarrow\Theta\).  Proper base change and Thom
 excision identify
 \begin{equation}\label{eq:stalk-costalk}
  i^*\mathcal K\cong R\Gamma(X,\Z)[4],\qquad
@@ -69,8 +69,10 @@ three.  Integrally, a free central point summand would contribute a unit block
 \(\Z\to\Z\).  Since \(A\) and \(B\) both have rank one, this contradicts
 the Smith factor three in \eqref{eq:central-zigzag}.
 
-In characteristic three, the universal-coefficient sequence and
-Lemma~\ref{lem:link-cohomology} give
+The Gysin sequence also gives \(H^5(K,\Z)=0\), since \(H^5(X,\Z)=0\) and
+\(H^4(X,\Z)\xrightarrow{-h}H^6(X,\Z)\) is an isomorphism.  In characteristic
+three, the universal-coefficient sequence and
+Lemma~\ref{lem:link-cohomology} therefore give
 \[
  \dim_{\F_3}H^3(K,\F_3)=
  \dim_{\F_3}H^4(K,\F_3)=11.
@@ -115,7 +117,7 @@ extension cannot split because \(\mathcal Q\) has no point quotient; the
 second cannot split because \(\mathcal P_3/\delta\) has no point subobject.
 The canonical projection sequences make this the unique composition series.
 Thus \(\mathcal P_3\) is uniserial of length three, completing the proof of
-Theorem~\ref{thm:integral-decomposition}.
+Theorem~\ref{thm:integral-decomposition}.\proves{thm:integral-decomposition}\uses{eq:stalk-costalk,eq:three-intersection-blocks,eq:central-zigzag,eq:mod-three-zigzag,lem:link-cohomology}\ReaderScopeEnd
 
 \begin{proof}[Proof of Corollary~\ref{cor:modular-rhl}]
 The class \(\eta=c_1(\mathcal O_M(-X))\) restricts to \(h\) on the
@@ -130,7 +132,7 @@ The relative Lefschetz map is multiplication by three, so its reduction
 modulo three is zero rather than an isomorphism.
 \end{proof}
 
-We finish by recording the global fate of \(\tau\).  Apply
+\ReaderScope{passage:link-class}{Lift of the link class}We finish by recording the global fate of \(\tau\).  Apply
 Lemma~\ref{lem:clean-base-change} to
 \(T=[\mathrm{pt}]\otimes1\in H^4(F\times F,\Z)\), and put
 \[
@@ -140,10 +142,10 @@ Then
 \begin{equation}\label{eq:degree-four-fano-lift}
  e^*u_4=\ell,\qquad b_*u_4=[F]=\theta^{[3]}.
 \end{equation}
-The restriction of \(u_4|_U\) to the link is \(\tau\).  This class has
+The restriction of \(u_4|_U\) to the link is \(\tau\).  The class \(u_4|_U\) has
 infinite order: if it vanished rationally, then \(u_4\) would be rationally
 supported on the contracted divisor and would have zero pushforward to
-\(J\), contrary to \eqref{eq:degree-four-fano-lift}.
+\(J\), contrary to \eqref{eq:degree-four-fano-lift}.\uses{lem:clean-base-change}\ReaderScopeEnd
 
 Rationally, \(H^4(U)\to H^4(K)\) is zero.  One way to see this is to combine
 \eqref{eq:kraemer-decomposition} with the pair sequence for \((M,U)\): the
@@ -157,7 +159,7 @@ torsion, and \eqref{eq:degree-four-fano-lift} shows that it is exactly
 \begin{equation}\label{eq:degree-four-index-three}
  0\longrightarrow IH^4(\Theta,\Z)\longrightarrow H^4(U,\Z)
  \longrightarrow\Z/3\longrightarrow0.
-\end{equation}
+\end{equation}\uses{eq:degree-four-fano-lift,eq:kraemer-decomposition,thm:main-escape,lem:link-cohomology}
 
 Finally, normality and the Deligne model give a triangle
 \[
@@ -171,7 +173,7 @@ therefore vanishes.  It follows that
 \begin{equation}\label{eq:ordinary-equals-intersection-above-middle}
  H^k(\Theta,\Z)\xrightarrow{\sim}IH^k(\Theta,\Z)
  \qquad(k\geq4).
-\end{equation}
+\end{equation}\uses{prop:topological-exact,prop:endpoint-lifts,eq:ih-smooth-locus,lem:link-cohomology}
 Together, \eqref{eq:degree-four-index-three} and
 \eqref{eq:ordinary-equals-intersection-above-middle} show that the local
 order-three class is an index-three attachment, not a global torsion class.

@@ -1,0 +1,77 @@
+{
+ "context": "The theta divisor of a smooth complex cubic threefold \\(X\\) has a single singular point, and [Beauville showed](source:beauville) that its tangent cone there gives back \\(X\\). Blowing up the point puts a copy of \\(X\\) in its place. [Krämer](source:kraemer) computed what the point contributes to cohomology with complex coefficients. This paper finds the answer over the integers, where two primes appear. In degree three, classes from the Jacobian and classes from \\(X\\) are tied together modulo 2. In even degree the number 3, the degree of the cubic, prevents one of the three splittings that exist over the rationals.",
+ "figure": {
+  "title": "Can every edge be 1?",
+  "text": "Give each corner a weight. Each edge gets the sum of the weights at its two ends. Try to make all six edges equal to 1. No integer weights do it, but four weights \\(\\tfrac12\\) do. The vector with all edges 1 is therefore not in the image of the integer weights, but it lies in the [saturation](term:saturation) of that image. Ten blocks of this kind account for every factor 2 in the first theorem."
+ },
+ "results": [
+  [
+   "thm:main-lattice",
+   "The integral cohomology in degree three, free of rank 130, and how its two parts are glued modulo 2."
+  ],
+  [
+   "thm:integral-decomposition",
+   "Three point summands over the rationals, only two over the integers."
+  ]
+ ],
+ "matters": [
+  "The lattice belongs to the singular [theta divisor](term:theta-divisor) and not only to its resolution. In degree three it is [the integral intersection cohomology](result:cor:main-ih) of \\(\\Theta\\).",
+  "A theorem that holds over the rationals fails modulo 3. The two outer [point summands](term:point-summand) are joined by a map that is an isomorphism over the rationals. Over the integers [it is multiplication by 3](result:cor:modular-rhl), so relative hard Lefschetz fails modulo 3."
+ ],
+ "terms": {
+  "theta-divisor": {
+   "title": "Theta divisor",
+   "text": "The intermediate Jacobian of \\(X\\) is a complex torus built from \\(H^3(X,\\Z)\\). It carries a principal polarization, which is the class of a hypersurface \\(\\Theta\\) of dimension four. For a smooth cubic threefold \\(\\Theta\\) can be placed so that its only singular point is the origin of the torus. That point has multiplicity three, and the directions of the tangent cone there form the cubic \\(X\\) itself.",
+   "pictures": [],
+   "more": {
+    "text": "Theta divisor on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Theta_divisor"
+   }
+  },
+  "saturation": {
+   "title": "Saturation",
+   "text": "The saturation of a subgroup of a lattice consists of all lattice vectors that have a nonzero multiple in the subgroup. The quotient of the saturation by the subgroup is a finite group. It measures which vectors can be reached with fractions but not with integers.",
+   "pictures": [
+    {
+     "image": "terms/saturation.svg",
+     "title": "A subgroup of index two in its saturation",
+     "alt": "A grid of lattice points with one diagonal line. On the line, open rings and filled dots alternate, with a ring at each end.",
+     "caption": "Filled dots are the multiples of the vector \\((2,2)\\). The rings are the other lattice points on the same line. Together they are the saturation, which consists of the multiples of \\((1,1)\\)."
+    }
+   ],
+   "more": {
+    "text": "Pure subgroup on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pure_subgroup"
+   }
+  },
+  "point-summand": {
+   "title": "Point summand",
+   "text": "The direct image of the blow-up is an object on \\(\\Theta\\) that records the cohomology of the fibre over each point. A point summand is a direct summand of it that lives at the singular point only. The intersection complex is the extension from the smooth part of \\(\\Theta\\) that has no such object at the singular point, neither as a subobject nor as a quotient. Its cohomology is intersection cohomology.",
+   "pictures": [],
+   "more": {
+    "text": "Intersection homology on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Intersection_homology"
+   }
+  }
+ },
+ "related": [
+  {
+   "paper": "cubic-theta-notes",
+   "relation": "Uses the same tangent cone and asks how much of it survives when the cubic becomes singular."
+  }
+ ],
+ "sources": {
+  "beauville": {
+   "url": "https://doi.org/10.1007/BFb0093588",
+   "title": "Les singularités du diviseur Θ de la jacobienne intermédiaire de l'hypersurface cubique dans P⁴",
+   "citation": "A. Beauville, Algebraic Threefolds (Varenna, 1981), Lecture Notes in Mathematics 947 (1982), 190–208",
+   "text": "The theta divisor has one singular point, an ordinary triple point, and its projectivized tangent cone is the cubic."
+  },
+  "kraemer": {
+   "url": "https://doi.org/10.1007/s00229-015-0785-z",
+   "title": "Cubic threefolds, Fano surfaces and the monodromy of the Gauss map",
+   "citation": "T. Krämer, Manuscripta Mathematica 149 (2016), 303–314",
+   "text": "The proof of Corollary 6 finds the correction at the singular point in the decomposition theorem, with complex coefficients."
+  }
+ }
+}

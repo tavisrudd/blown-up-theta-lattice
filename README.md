@@ -25,7 +25,7 @@ make check
 ```
 
 The build uses the repository's pinned manuscript environment and fails on
-LaTeX warnings or spacing-lint errors.  Every theorem in the paper is proved
+LaTeX warnings.  Every theorem in the paper is proved
 structurally; the earlier finite lattice certificates are regression evidence
 only and are not part of the manuscript's trust boundary.
 

@@ -1,6 +1,6 @@
-\section{The dual escape lattice}\label{sec:duality}
+\section{The dual escape lattice}\label{sec:duality}\ReaderPartOf{thm:main-escape}
 
-We prove Theorem~\ref{thm:main-escape}.  Poincare duality identifies
+\ReaderScope{proof-thm:main-escape}{Proof}We prove Theorem~\ref{thm:main-escape}.  Poincar\'e duality identifies
 \(H^5(M,\Z)/\operatorname{tors}\) unimodularly with
 \(\operatorname{Hom}(H^3(M,\Z),\Z)\).  Under this identification,
 \(b_*:H^5(M,\Z)/\operatorname{tors}\to H^7(J,\Z)\) is restriction of
@@ -48,9 +48,9 @@ Since \(y\) is unimodular, restriction identifies this kernel with
 \(2H^3(X,\Z)\).  Thus \eqref{eq:escape-dual} is free of rank ten.  An
 exceptional Gysin functional pairs against \(2H^3(X,\Z)\), so its image in
 \eqref{eq:escape-dual} is exactly twice the unimodular dual lattice.  This
-is \(2E_M\), proving Theorem~\ref{thm:main-escape}.
+is \(2E_M\), proving Theorem~\ref{thm:main-escape}.\proves{thm:main-escape}\uses{thm:main-lattice,eq:main-fibre-product,prop:endpoint-lifts,eq:degree-five-push,eq:escape-dual}\ReaderScopeEnd
 
-\begin{remark}\label{rem:two-torsion-location}
+\begin{remark}\label{rem:two-torsion-location}\uses{thm:main-lattice,thm:main-escape}
 The group \((\Z/2)^{10}\) occurs twice for dual reasons.  In degree three
 it is the saturation quotient of the image in \(J\).  In degree five it is
 the quotient of a free rank-ten lattice by the exceptional sublattice.

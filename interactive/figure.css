@@ -1,0 +1,14 @@
+.but svg { max-width:460px; margin:0 auto }
+.but svg text { text-anchor:middle; dominant-baseline:central }
+.but :is(th,td) { overflow-wrap:normal }
+.but .name { fill:var(--muted) }
+.but svg .side { fill:var(--muted); text-anchor:start }
+.but .edge { stroke:var(--blue); stroke-width:2 }
+.but .edge.broken { stroke:var(--rust); stroke-dasharray:5 4 }
+.but .tag { fill:var(--wash); stroke:none }
+.but .vertex { fill:var(--wash); stroke:var(--ink); stroke-width:1.4 }
+.but .chosen { fill:none; stroke:var(--muted); stroke-width:1 }
+.but .arrow { stroke:var(--rust); stroke-width:2; stroke-dasharray:5 4 }
+.but .arrow.unit { stroke:var(--blue); stroke-dasharray:none }
+.but .head { fill:var(--rust) }
+.but .head.unit { fill:var(--blue) }

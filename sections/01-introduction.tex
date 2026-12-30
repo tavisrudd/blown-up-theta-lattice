@@ -1,10 +1,10 @@
-\section{Introduction}\label{sec:introduction}
+\section{Introduction}\label{sec:introduction}\ReaderCites{BeauvilleTheta,ClemensGriffiths,KraemerE6,deCataldoMigliorini,Cipriani,FaulknerMiller}
 
 Let \(X\subset\mathbf P^4_{\C}\) be a smooth cubic threefold and let
 \((J,\Theta)\) be its principally polarized intermediate Jacobian.  The
 theta divisor has a unique singular point, an ordinary triple point at the
 origin, and its projectivized tangent cone is \(X\)
-\cite[Theorem~1]{BeauvilleTheta}.  Its blow-up
+\cite[Introduction, main theorem]{BeauvilleTheta}.  Its blow-up
 \[
  \sigma:M=\operatorname{Bl}_0\Theta\longrightarrow\Theta
 \]
@@ -59,7 +59,7 @@ More precisely, \((b_*,e^*)\) embeds \(H^3(M,\Z)\) in
 \end{equation}
 In particular, \(H^3(M,\Z)\) is torsion-free of rank \(130\), and the
 nonzero Smith factors of \(L\) are \(1^{110},2^{10}\).
-\end{theorem}
+\end{theorem}\ReaderInteractive{edges}\ReaderCites{BeauvilleTheta,ClemensGriffiths}
 
 The split sequence \eqref{eq:main-exact} alone does not see the arithmetic
 content: any lift of \(\gamma\) has pushforward in the mod-two coset
@@ -74,7 +74,7 @@ two.  Put
  \bigl(b^*H^5(J,\Z)+\operatorname{tors}\bigr).
 \end{equation}
 
-\begin{theorem}[Escape lattice]\label{thm:main-escape}
+\begin{theorem}[Escape lattice]\label{thm:main-escape}\uses{eq:escape-definition}
 The group \(E_M\) is free of rank ten.  The image of
 \(e_*H^3(X,\Z)\) in \(E_M\) is exactly \(2E_M\).  Consequently
 \[
@@ -85,8 +85,8 @@ The group \(E_M\) is free of rank ten.  The image of
 
 The lattice is intrinsic to the singular theta divisor in middle degree.
 
-\begin{corollary}[Integral intersection cohomology]\label{cor:main-ih}
-There are natural isomorphisms
+\begin{corollary}[Integral intersection cohomology]\label{cor:main-ih}\uses{thm:main-lattice}
+There is a natural isomorphism
 \[
  IH^3(\Theta,\Z)\cong H^3(M,\Z)
 \]
@@ -98,7 +98,7 @@ and an exact sequence
 \]
 Under these identifications, Theorem~\ref{thm:main-lattice} computes the
 integral lattice \(IH^3(\Theta,\Z)\).
-\end{corollary}
+\end{corollary}\ReaderCites{GoreskyMacPhersonIHII}
 
 The same resolution has a different integral defect in even degree.  Put
 \(\mathcal K=R\sigma_*\Z_M[4]\), and let \(\Z_0\) denote the skyscraper
@@ -121,7 +121,7 @@ reduction \(\mathcal P_3\) is a uniserial perverse sheaf of length three.  It
 has a canonical filtration whose successive factors are
 \(\F_{3,0}\), \(\IC_\Theta(\F_3)\), and \(\F_{3,0}\), and both adjacent
 extensions are nonsplit.
-\end{theorem}
+\end{theorem}\ReaderInteractive{blocks}\ReaderCites{deCataldoMigliorini,JuteauMautnerWilliamson,Cipriani}
 
 Let \(\eta=c_1(\mathcal O_M(-X))\), the natural relatively ample class.
 
@@ -134,7 +134,7 @@ On the two outer perverse cohomology sheaves, the relative Lefschetz map is
  \qquad x\longmapsto3x.
 \]
 Consequently relative hard Lefschetz fails after reduction modulo three.
-\end{corollary}
+\end{corollary}\uses{thm:integral-decomposition,lem:link-cohomology}
 
 The order-three link class is not global torsion: a degree-four class from
 the Fano difference map restricts to it.  Consequently

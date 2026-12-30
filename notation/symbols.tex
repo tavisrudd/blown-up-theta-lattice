@@ -1,0 +1,958 @@
+% Scoped symbol definitions for "Integral Cohomology and Modular Decomposition for the Theta Divisor of a Cubic Threefold".
+
+% --- Abstract ---
+\ReaderSymbol{paper-start}{\Theta}
+  {Theta divisor}{Projective variety of dimension four}
+  {The theta divisor of the intermediate Jacobian of $X$. Its only singular point is an ordinary triple point at the origin.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{M}
+  {Blow-up of the theta divisor}{Smooth projective variety of dimension four}
+  {$M=\operatorname{Bl}_0\Theta$. Its exceptional divisor is $X$, with normal bundle $\cO_X(-1)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\sigma}
+  {Resolution}{Morphism from $M$ to $\Theta$}
+  {The blow-up of $\Theta$ at its singular point. It contracts $X$ to that point and is an isomorphism elsewhere.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\operatorname{Bl}_0}
+  {Blow-up at the origin}{Construction}
+  {The blow-up of a variety at the point $0$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\Z}
+  {Integers}{Ring}
+  {The integers, used mostly as coefficients of cohomology.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{IH}
+  {Intersection cohomology}{Graded group}
+  {$IH^k(\Theta,\Z)$ is the intersection cohomology of $\Theta$ for the middle perversity with integral coefficients, computed by the truncation in Section 6. The superscript is the degree.}
+  {}
+  {sec:intersection}
+\ReaderSymbol{paper-start}{R\sigma_*}
+  {Derived direct image}{Functor}
+  {The derived pushforward of sheaves along $\sigma:M\to\Theta$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\Z_M}
+  {Constant sheaf on the blow-up}{Sheaf on $M$}
+  {The constant sheaf on $M$ with stalk $\Z$. A number in square brackets after it is a shift in the derived category.}
+  {}
+  {sec:introduction}
+
+% --- Theorem 1.1, whose statement the overview shares ---
+\ReaderSymbol{thm:main-lattice}{X}
+  {Cubic threefold}{Smooth projective variety of dimension three}
+  {A smooth cubic hypersurface in $\mathbf P^4_{\C}$. It is also the exceptional divisor of the blow-up $M$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{thm:main-lattice}{H}
+  {Cohomology}{Graded group}
+  {Singular cohomology with the coefficients shown as second argument. The superscript is the degree.}
+  {}
+  {sec:introduction}
+
+% --- Section 1 ---
+\ReaderUse{sec:introduction}{thm:main-lattice}{X}
+\ReaderUse{sec:introduction}{thm:main-lattice}{H}
+\ReaderUse{sec:introduction}{paper-start}{\Theta}
+\ReaderUse{sec:introduction}{paper-start}{M}
+\ReaderUse{sec:introduction}{paper-start}{\sigma}
+\ReaderUse{sec:introduction}{paper-start}{\operatorname{Bl}_0}
+\ReaderUse{sec:introduction}{paper-start}{\Z}
+\ReaderUse{sec:introduction}{paper-start}{IH}
+\ReaderUse{sec:introduction}{paper-start}{R\sigma_*}
+\ReaderUse{sec:introduction}{paper-start}{\Z_M}
+\ReaderSymbol{sec:introduction}{\mathbf P^4_{\C}}
+  {Projective four-space}{Complex projective variety}
+  {The projective space of dimension four over the complex numbers, in which $X$ lies.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{J}
+  {Intermediate Jacobian}{Principally polarized abelian variety of dimension five}
+  {The intermediate Jacobian of $X$, with the polarization given by $\Theta$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\cO_X(-1)}
+  {Tautological line bundle}{Line bundle on $X$}
+  {The dual of the hyperplane bundle on $X\subset\mathbf P^4$. It is the normal bundle of $X$ in $M$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{i}
+  {Inclusion of the theta divisor}{Closed embedding}
+  {The inclusion of $\Theta$ in $J$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{b}
+  {Map to the Jacobian}{Morphism from $M$ to $J$}
+  {$b=i\sigma$, the blow-up followed by the inclusion of $\Theta$ in $J$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{e}
+  {Inclusion of the exceptional divisor}{Closed embedding}
+  {The inclusion of $X$ in $M$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\Lambda}
+  {First cohomology of the Jacobian}{Unimodular symplectic lattice of rank ten}
+  {$\Lambda=H^1(J,\Z)$, with the form given by the principal polarization.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\theta}
+  {Polarization class}{Element of $\bigwedge^2\Lambda$}
+  {$\theta=[\Theta]$, the class of the theta divisor in $H^2(J,\Z)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\theta^{[r]}}
+  {Divided power}{Integral class}
+  {$\theta^{[r]}=\theta^r/r!$, an element of $\bigwedge^{2r}\Lambda$. The number in brackets is $r$.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{\theta^{[r]}}{\theta^{[2]}, \theta^{[3]}}
+\ReaderSymbol{sec:introduction}{r}
+  {Exponent of a divided power}{Nonnegative integer}
+  {The power of $\theta$ that is divided by $r!$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{L}
+  {Lefschetz map}{Homomorphism from $\bigwedge^3\Lambda$ to $\bigwedge^5\Lambda$}
+  {Multiplication by $\theta$, that is, $L(\alpha)=\theta\wedge\alpha$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\alpha}
+  {Class of degree three}{Element of $\bigwedge^3\Lambda$}
+  {The argument of the Lefschetz map.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\Sat}
+  {Saturation}{Subgroup of a lattice}
+  {All elements of the surrounding lattice that have a nonzero multiple in the given subgroup.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{S}
+  {Saturated image}{Subgroup of $\bigwedge^5\Lambda$}
+  {The saturation of $L\bigwedge^3\Lambda$ in $\bigwedge^5\Lambda$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{y}
+  {Identification with the lattice of the Jacobian}{Isomorphism from $H^3(X,\Z)$ to $\Lambda$}
+  {The integral isomorphism given by the universal line on $X$ and the principal polarization. Its global sign is fixed in Section 4.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{b^*}
+  {Pullback from the Jacobian}{Homomorphism in cohomology}
+  {Pullback along $b:M\to J$. It keeps the degree.}
+  {}
+  {thm:main-lattice}
+\ReaderSymbol{sec:introduction}{e^*}
+  {Restriction to the exceptional divisor}{Homomorphism in cohomology}
+  {Restriction of classes from $M$ to $X$. It keeps the degree.}
+  {}
+  {thm:main-lattice}
+\ReaderSymbol{sec:introduction}{b_*}
+  {Pushforward to the Jacobian}{Gysin homomorphism}
+  {The Gysin map of $b:M\to J$. It raises the degree by two.}
+  {}
+  {thm:main-lattice}
+\ReaderSymbol{sec:introduction}{e_*}
+  {Pushforward from the exceptional divisor}{Gysin homomorphism}
+  {The Gysin map of $e:X\to M$. It raises the degree by two.}
+  {}
+  {thm:main-escape}
+\ReaderSymbol{sec:introduction}{s}
+  {Pushforward component}{Element of $S$}
+  {The first entry of a pair in the fibre product. Square brackets denote its class modulo $L\bigwedge^3\Lambda$.}
+  {}
+  {eq:main-fibre-product}
+\ReaderSymbol{sec:introduction}{\gamma}
+  {Restriction component}{Element of $H^3(X,\Z)$}
+  {A class on the cubic, the second entry of a pair in the fibre product.}
+  {}
+  {eq:main-fibre-product}
+\ReaderSymbol{sec:introduction}{E_M}
+  {Escape lattice}{Abelian group}
+  {The quotient of $H^5(M,\Z)$ by its torsion and the classes pulled back from $J$. Theorem 1.2 shows that it is free of rank ten.}
+  {}
+  {eq:escape-definition}
+\ReaderSymbol{sec:introduction}{\operatorname{tors}}
+  {Torsion subgroup}{Subgroup}
+  {The elements of finite order in the cohomology group concerned.}
+  {}
+  {eq:escape-definition}
+\ReaderSymbol{sec:introduction}{\mathcal K}
+  {Direct image of the blow-up}{Object of the derived category of $\Theta$}
+  {$\mathcal K=R\sigma_*\Z_M[4]$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\Z_0}
+  {Point sheaf}{Skyscraper sheaf on $\Theta$}
+  {The sheaf with stalk $\Z$ at the singular point and zero elsewhere. A number in square brackets after it is a shift.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\mathcal P}
+  {Middle factor}{Perverse sheaf on $\Theta$ with integral coefficients}
+  {What remains of $\mathcal K$ after two shifted copies of $\Z_0$ have been split off. It restricts to $\Z_U[4]$.}
+  {}
+  {thm:integral-decomposition}
+\ReaderSymbol{sec:introduction}{\Z_U}
+  {Constant sheaf on the smooth part}{Sheaf on $U$}
+  {The constant sheaf on $U=\Theta\setminus\{0\}$ with stalk $\Z$.}
+  {}
+  {thm:integral-decomposition}
+\ReaderSymbol{sec:introduction}{\IC_\Theta}
+  {Intersection complex}{Perverse sheaf on $\Theta$}
+  {The intermediate extension to $\Theta$ of the constant sheaf on its smooth part, shifted by four. Its coefficients are shown in brackets or are those of the passage.}
+  {}
+  {thm:integral-decomposition}
+\ReaderSymbol{sec:introduction}{\F_3}
+  {Field with three elements}{Field}
+  {The integers modulo three.}
+  {}
+  {thm:integral-decomposition}
+\ReaderSymbol{sec:introduction}{\mathcal P_3}
+  {Middle factor modulo three}{Perverse sheaf over $\F_3$}
+  {The derived reduction of $\mathcal P$ modulo three.}
+  {}
+  {thm:integral-decomposition}
+\ReaderSymbol{sec:introduction}{\F_{3,0}}
+  {Point sheaf modulo three}{Skyscraper sheaf on $\Theta$}
+  {The sheaf with stalk $\F_3$ at the singular point and zero elsewhere.}
+  {}
+  {thm:integral-decomposition}
+\ReaderSymbol{sec:introduction}{\eta}
+  {Relatively ample class}{Element of $H^2(M,\Z)$}
+  {$\eta=c_1(\mathcal O_M(-X))$. It is ample relative to $\sigma$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{c_1}
+  {First Chern class}{Class of degree two}
+  {The first Chern class of a line bundle.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\mathcal O_M(-X)}
+  {Ideal sheaf of the exceptional divisor}{Line bundle on $M$}
+  {The line bundle of the divisor $-X$. It restricts to the hyperplane bundle on $X$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{{}^pH}
+  {Perverse cohomology}{Functor}
+  {${}^pH^k$ is the perverse cohomology sheaf of degree $k$.}
+  {}
+  {cor:modular-rhl}
+\ReaderSymbol{sec:introduction}{x}
+  {Section of the point sheaf}{Element of $\Z$}
+  {An element of the stalk of $\Z_0$, on which the relative Lefschetz map acts.}
+  {}
+  {cor:modular-rhl}
+\ReaderSymbol{sec:introduction}{U}
+  {Smooth part of the theta divisor}{Smooth variety}
+  {$U=\Theta\setminus\{0\}$, which is also $M\setminus X$.}
+  {}
+  {sec:topology}
+\ReaderSymbol{sec:introduction}{k}
+  {Cohomological degree}{Integer}
+  {The degree in which ordinary and intersection cohomology are compared.}
+  {}
+  {eq:ordinary-equals-intersection-above-middle}
+\ReaderSymbol{sec:introduction}{n}
+  {Number of vertices}{Integer}
+  {The number of vertices of the complete graph that belongs to a block of $L$.}
+  {}
+  {eq:complete-graph-smith}
+\ReaderSymbol{sec:introduction}{z}
+  {Class of degree one}{Element of $\Lambda$}
+  {The vector that is multiplied by $\theta^{[2]}$ to represent a class of order two.}
+  {}
+  {eq:tau-isomorphism}
+\ReaderSymbol{sec:introduction}{\xi}
+  {Class of degree nine}{Element of $\bigwedge^9\Lambda$}
+  {The class whose Pontryagin product with $\theta^{[3]}$ is computed. In this formula $y(\xi)$ is its dual vector in $\Lambda$.}
+  {}
+  {lem:pontryagin-endpoint}
+\ReaderSymbol{sec:introduction}{y(\xi)}
+  {Symplectic wedge-dual}{Element of $\Lambda$}
+  {The vector of $\Lambda$ that corresponds to $\xi\in\bigwedge^9\Lambda$ under the wedge pairing and the symplectic form.}
+  {}
+  {lem:pontryagin-endpoint}
+
+% --- Section 2 ---
+\ReaderUse{sec:topology}{sec:introduction}{U}
+\ReaderUse{sec:topology}{paper-start}{\Theta}
+\ReaderUse{sec:topology}{paper-start}{M}
+\ReaderUse{sec:topology}{thm:main-lattice}{X}
+\ReaderSymbol{sec:topology}{H}
+  {Cohomology}{Graded group}
+  {Singular cohomology. The superscript is the degree. The first argument is a space, or a pair of spaces for relative cohomology. The last argument after it gives the coefficients. Without it they are the integers.}
+  {}
+  {lem:link-cohomology}
+\ReaderUse{sec:topology}{paper-start}{\Z}
+\ReaderUse{sec:topology}{sec:introduction}{J}
+\ReaderUse{sec:topology}{sec:introduction}{\Lambda}
+\ReaderUse{sec:topology}{sec:introduction}{\cO_X(-1)}
+\ReaderUse{sec:topology}{sec:introduction}{b^*}
+\ReaderUse{sec:topology}{sec:introduction}{e^*}
+\ReaderSymbol{sec:topology}{K}
+  {Link of the singular point}{Closed manifold of real dimension seven}
+  {The boundary of a small neighbourhood of the singular point in $\Theta$. It is the unit-circle bundle of $N_{X/M}$ over $X$.}
+  {}
+  {sec:topology}
+\ReaderSymbol{sec:topology}{N_{X/M}}
+  {Normal bundle of the exceptional divisor}{Line bundle on $X$}
+  {The normal bundle of $X$ in $M$, which is $\cO_X(-1)$.}
+  {}
+  {sec:topology}
+\ReaderSymbol{proof-lem:link-cohomology}{h}
+  {Hyperplane class}{Element of $H^2(X,\Z)$}
+  {The class of a hyperplane section of $X$. It generates $H^2(X,\Z)$, and $h^2=3\ell$.}
+  {}
+  {lem:link-cohomology}
+\ReaderSymbol{proof-lem:link-cohomology}{\ell}
+  {Class of a line}{Element of $H^4(X,\Z)$}
+  {The class of a line on $X$. It generates $H^4(X,\Z)$.}
+  {}
+  {lem:link-cohomology}
+\ReaderSymbol{proof-lem:link-cohomology}{k}
+  {Cohomological degree}{Integer from $0$ to $6$}
+  {The degree in the list of cohomology groups of $X$.}
+  {}
+  {lem:link-cohomology}
+\ReaderSymbol{proof-prop:topological-exact}{k}
+  {Cohomological degree}{Integer}
+  {The degree of a relative cohomology group of the pair $(\Theta,U)$.}
+  {}
+  {prop:topological-exact}
+\ReaderSymbol{proof-prop:topological-exact}{\widetilde H}
+  {Reduced cohomology}{Graded group}
+  {Singular cohomology without the class of the constant functions in degree zero. The superscript is the degree.}
+  {}
+  {prop:topological-exact}
+
+% --- Section 3 ---
+\ReaderSymbol{sec:lattice}{\Lambda}
+  {Symplectic lattice}{Unimodular symplectic lattice of rank $2g$}
+  {Any such lattice with $g\geq4$. The lattice of the introduction is the case $g=5$.}
+  {}
+  {sec:lattice}
+\ReaderSymbol{sec:lattice}{g}
+  {Number of symplectic pairs}{Integer, at least four}
+  {Half of the rank of $\Lambda$. For the cubic threefold it is five.}
+  {}
+  {sec:lattice}
+\ReaderSymbol{sec:lattice}{\theta}
+  {Polarization}{Element of $\bigwedge^2\Lambda$}
+  {The class of the symplectic form. In a symplectic basis it is $\sum_ie_i\wedge f_i$.}
+  {}
+  {sec:lattice}
+\ReaderSymbol{sec:lattice}{\theta^{[2]}}
+  {Divided square}{Element of $\bigwedge^4\Lambda$}
+  {$\theta^{[2]}=\theta^2/2$, the sum of the products $x_i\wedge x_j$ with $i<j$ in a symplectic basis.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:lattice}{L_3}
+  {Lefschetz map in degree three}{Homomorphism from $\bigwedge^3\Lambda$ to $\bigwedge^5\Lambda$}
+  {Multiplication by $\theta$. For $g=5$ it is the map $L$ of the introduction.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderUse{sec:lattice}{sec:introduction}{\alpha}
+\ReaderUse{sec:lattice}{sec:introduction}{\Sat}
+\ReaderSymbol{sec:lattice}{\im L_3}
+  {Image of the Lefschetz map}{Subgroup of $\bigwedge^5\Lambda$}
+  {All classes $\theta\wedge\alpha$ with $\alpha\in\bigwedge^3\Lambda$.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{sec:lattice}{\tau}
+  {Saturation isomorphism}{Isomorphism from $\Lambda/2\Lambda$ to $\Sat(\im L_3)/\im L_3$}
+  {It sends $z$ to the class of $\theta^{[2]}\wedge z$.}
+  {}
+  {eq:tau-isomorphism}
+\ReaderSymbol{sec:lattice}{z}
+  {Vector of the lattice}{Element of $\Lambda$}
+  {In the map $\tau$ it stands for its class modulo two.}
+  {}
+  {eq:tau-isomorphism}
+\ReaderUse{proof-thm:symplectic-saturation}{paper-start}{\Z}
+\ReaderSymbol{proof-thm:symplectic-saturation}{e_i}
+  {First vectors of the symplectic pairs}{Elements of $\Lambda$}
+  {$e_1,f_1,\ldots,e_g,f_g$ is a symplectic basis of $\Lambda$. The subscript numbers the pair.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderAlias{proof-thm:symplectic-saturation}{e_i}{e_1, e_g, e_k}
+\ReaderSymbol{proof-thm:symplectic-saturation}{f_i}
+  {Second vectors of the symplectic pairs}{Elements of $\Lambda$}
+  {$e_1,f_1,\ldots,e_g,f_g$ is a symplectic basis of $\Lambda$. The subscript numbers the pair.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderAlias{proof-thm:symplectic-saturation}{f_i}{f_1, f_g, f_k}
+\ReaderSymbol{proof-thm:symplectic-saturation}{x_i}
+  {Full pair}{Element of $\bigwedge^2\Lambda$}
+  {$x_i=e_i\wedge f_i$. The subscript numbers the pair.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderAlias{proof-thm:symplectic-saturation}{x_i}{x_j}
+\ReaderSymbol{proof-thm:symplectic-saturation}{i}
+  {Number of a symplectic pair}{Integer from $1$ to $g$}
+  {It numbers the pairs $e_i,f_i$ of the symplectic basis.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{proof-thm:symplectic-saturation}{j}
+  {Number of a second symplectic pair}{Integer from $1$ to $g$}
+  {In the block formula it is a pair outside $A\cup T$. In the divided square it is a pair with $i<j$.}
+  {}
+  {eq:up-incidence}
+\ReaderSymbol{proof-thm:symplectic-saturation}{A}
+  {Singleton set}{Set of numbers of symplectic pairs}
+  {The pairs of which exactly one vector occurs in the exterior monomial.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{proof-thm:symplectic-saturation}{u_A}
+  {Singleton factor}{Exterior monomial}
+  {The product of one chosen vector, $e_i$ or $f_i$, for each $i\in A$.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{proof-thm:symplectic-saturation}{T}
+  {Set of full pairs}{Set of numbers of symplectic pairs}
+  {The pairs of which both vectors occur in the exterior monomial. It is disjoint from $A$.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{proof-thm:symplectic-saturation}{x_T}
+  {Product of full pairs}{Exterior monomial}
+  {The product of the $x_i$ with $i\in T$. The subscript is the set of pairs.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderAlias{proof-thm:symplectic-saturation}{x_T}{x_{T\cup\{j\}}}
+\ReaderSymbol{proof-thm:symplectic-saturation}{\operatorname{Sp}(\Lambda,\theta)}
+  {Symplectic group}{Group of automorphisms of $\Lambda$}
+  {The automorphisms of the lattice $\Lambda$ that preserve $\theta$.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{passage:graph}{n}
+  {Number of vertices}{Integer, at least three}
+  {$n=g-1$. The vertices of the complete graph are the symplectic pairs other than the one in $A$.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{passage:graph}{U_n}
+  {Incidence map of the complete graph}{Homomorphism from $\Z^n$ to $\Z^{\binom n2}$}
+  {It sends a vertex to the sum of the edges that contain it, without signs.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{passage:graph}{i}
+  {Number of a vertex}{Integer from $1$ to $n$}
+  {It numbers the vertices of the complete graph and the columns of the matrix of $U_n$.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{passage:graph}{j}
+  {Number of a second vertex}{Integer from $1$ to $n$}
+  {A vertex other than the first one. Together they form an edge, which numbers a row of the matrix.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{passage:graph}{k}
+  {Number of a vertex outside the triangle}{Integer from $4$ to $n$}
+  {The edges $\{1,k\}$ and the three edges of a triangle give a minor $\pm2$.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderSymbol{passage:graph}{a_i}
+  {Coefficient of a vertex}{Integer}
+  {The coefficients of a vector in the kernel of $U_n$. The subscript is the vertex.}
+  {}
+  {thm:symplectic-saturation}
+\ReaderAlias{passage:graph}{a_i}{a_j}
+\ReaderSymbol{passage:graph}{\operatorname{SNF}}
+  {Smith normal form}{Diagonal integer matrix}
+  {The diagonal form of an integer matrix under invertible integral row and column operations, with each entry dividing the next.}
+  {}
+  {eq:complete-graph-smith}
+
+% --- Section 4 ---
+\ReaderUse{sec:geometric-glue}{thm:main-lattice}{X}
+\ReaderUse{sec:geometric-glue}{thm:main-lattice}{H}
+\ReaderUse{sec:geometric-glue}{paper-start}{\Z}
+\ReaderUse{sec:geometric-glue}{paper-start}{\Theta}
+\ReaderUse{sec:geometric-glue}{paper-start}{M}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{J}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{\Lambda}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{b}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{b_*}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{e^*}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{\theta^{[r]}}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{y}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{y(\xi)}
+\ReaderUse{sec:geometric-glue}{sec:introduction}{\operatorname{tors}}
+\ReaderSymbol{sec:geometric-glue}{F}
+  {Fano surface}{Smooth projective surface}
+  {The surface that parametrizes the lines on $X$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{[F]}
+  {Class of the Fano surface}{Element of $H^6(J,\Z)$}
+  {The class of the image of $F$ in $J$ under the Albanese embedding. It equals $\theta^{[3]}$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{a}
+  {Albanese embedding}{Closed embedding of $F$ in $J$}
+  {The Albanese map of the Fano surface, which is injective and takes values in $J$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\psi}
+  {Difference map}{Morphism from $F\times F$ to $\Theta$}
+  {$\psi(r,s)=a(s)-a(r)$. It is generically finite of degree six. In the square it is followed by the inclusion in $J$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{r}
+  {First line}{Point of $F$}
+  {The line that is subtracted in the difference map.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{s}
+  {Second line}{Point of $F$}
+  {The line that is added in the difference map.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\Delta}
+  {Diagonal}{Closed surface in $F\times F$}
+  {The pairs of equal lines. $\Delta^*$ is restriction to the diagonal, which is identified with $F$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\operatorname{Bl}_{\Delta}}
+  {Blow-up of the diagonal}{Construction}
+  {The blow-up along $\Delta$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{Y}
+  {Blow-up of the product}{Smooth projective variety of dimension four}
+  {The blow-up of $F\times F$ along the diagonal.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{q}
+  {Lift of the difference map}{Morphism from $Y$ to $M$}
+  {The top arrow of the square, with $bq=\psi\mu$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\mu}
+  {Blow-down}{Morphism from $Y$ to $F\times F$}
+  {The blow-up map of the diagonal.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{P}
+  {Universal line}{Smooth projective threefold}
+  {The pairs of a line on $X$ and a point on it. It is also the exceptional divisor of $\mu$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\mathbf P}
+  {Projectivization}{Construction}
+  {The bundle of lines through zero in the fibres of a vector bundle.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{T_F}
+  {Tangent bundle}{Vector bundle of rank two on $F$}
+  {The tangent bundle of the Fano surface.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\ell}
+  {Line on the cubic}{Point of $F$}
+  {A line contained in $X$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{x}
+  {Point of the cubic}{Point of $X$}
+  {A point on the line $\ell$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\pi}
+  {Projection to the Fano surface}{Morphism from $P$ to $F$}
+  {It keeps the line of a pair. Its fibres are projective lines.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{p}
+  {Projection to the cubic}{Morphism from $P$ to $X$}
+  {It keeps the point of a pair.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\pi_*}
+  {Integration over the lines}{Gysin homomorphism}
+  {The Gysin map of $\pi:P\to F$. It lowers the degree by two.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{p_*}
+  {Pushforward to the cubic}{Gysin homomorphism}
+  {The Gysin map of $p:P\to X$. It keeps the degree.}
+  {}
+  {eq:cylinder-adjoint}
+\ReaderSymbol{sec:geometric-glue}{\beta}
+  {Class on the Fano surface}{Element of $H^3(F,\Z)$ modulo torsion}
+  {The class from which $\xi=a_*\beta$ is formed.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{a_*}
+  {Pushforward from the Fano surface}{Gysin homomorphism}
+  {The Gysin map of $a:F\to J$. It raises the degree by six.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{sec:geometric-glue}{\xi}
+  {Class of degree nine}{Element of $H^9(J,\Z)$}
+  {$\xi=a_*\beta$, an element of $\bigwedge^9\Lambda$.}
+  {}
+  {sec:geometric-glue}
+\ReaderSymbol{lem:clean-base-change}{T}
+  {Class on the product}{Element of $H^*(F\times F,\Z)$}
+  {An arbitrary integral class.}
+  {}
+  {lem:clean-base-change}
+\ReaderSymbol{lem:clean-base-change}{q_*}
+  {Pushforward to the blow-up}{Gysin homomorphism}
+  {The Gysin map of $q:Y\to M$. It keeps the degree.}
+  {}
+  {lem:clean-base-change}
+\ReaderSymbol{lem:clean-base-change}{\psi_*}
+  {Pushforward along the difference map}{Gysin homomorphism}
+  {The Gysin map of $\psi$, regarded as a map from $F\times F$ to $J$. It raises the degree by two.}
+  {}
+  {lem:clean-base-change}
+\ReaderSymbol{proof-lem:clean-base-change}{C}
+  {Fibre of the universal line}{Projective line}
+  {A fibre of $P\to F$.}
+  {}
+  {lem:clean-base-change}
+\ReaderUse{proof-lem:clean-base-change}{sec:introduction}{e_*}
+\ReaderSymbol{proof-lem:clean-base-change}{j}
+  {Inclusion of the exceptional divisor}{Closed embedding}
+  {The inclusion of $P$ in $Y$.}
+  {}
+  {lem:clean-base-change}
+\ReaderSymbol{proof-lem:clean-base-change}{j_*}
+  {Pushforward from the exceptional divisor}{Gysin homomorphism}
+  {The Gysin map of $j:P\to Y$. It raises the degree by two.}
+  {}
+  {lem:clean-base-change}
+\ReaderSymbol{proof-lem:clean-base-change}{\mu_*}
+  {Pushforward along the blow-down}{Gysin homomorphism}
+  {The Gysin map of $\mu:Y\to F\times F$. It keeps the degree.}
+  {}
+  {lem:clean-base-change}
+\ReaderSymbol{lem:pontryagin-endpoint}{\xi}
+  {Class of degree nine}{Element of $\bigwedge^9\Lambda$}
+  {An arbitrary element of the ninth exterior power.}
+  {}
+  {lem:pontryagin-endpoint}
+\ReaderSymbol{proof-lem:pontryagin-endpoint}{\xi}
+  {Class of degree nine}{Element of $\bigwedge^9\Lambda$}
+  {The oriented product of all vectors of a symplectic basis except one.}
+  {}
+  {lem:pontryagin-endpoint}
+\ReaderSymbol{proof-lem:pontryagin-endpoint}{\eta}
+  {Test class}{Element of $\bigwedge^5\Lambda$}
+  {A class of degree five on $J$, against which the Pontryagin product is paired.}
+  {}
+  {lem:pontryagin-endpoint}
+\ReaderSymbol{proof-lem:pontryagin-endpoint}{m}
+  {Addition}{Morphism from $J\times J$ to $J$}
+  {The group law of $J$.}
+  {}
+  {lem:pontryagin-endpoint}
+\ReaderSymbol{proof-lem:pontryagin-endpoint}{\operatorname{pr}_1}
+  {Projections}{Morphisms from $J\times J$ to $J$}
+  {The projection to the factor with the number in the subscript.}
+  {}
+  {lem:pontryagin-endpoint}
+\ReaderAlias{proof-lem:pontryagin-endpoint}{\operatorname{pr}_1}{\operatorname{pr}_2}
+\ReaderSymbol{prop:endpoint-lifts}{\gamma}
+  {Class on the cubic}{Element of $H^3(X,\Z)$}
+  {An arbitrary class of degree three, which is to be lifted to $M$.}
+  {}
+  {prop:endpoint-lifts}
+\ReaderSymbol{prop:endpoint-lifts}{u_\gamma}
+  {Endpoint lift}{Element of $H^3(M,\Z)$}
+  {A class that restricts to $\gamma$ on $X$ and has pushforward $\theta^{[2]}\wedge y(\gamma)$.}
+  {}
+  {eq:endpoint-lift}
+\ReaderUse{proof-prop:endpoint-lifts}{prop:endpoint-lifts}{\gamma}
+\ReaderUse{proof-prop:endpoint-lifts}{prop:endpoint-lifts}{u_\gamma}
+\ReaderUse{proof-prop:endpoint-lifts}{lem:clean-base-change}{q_*}
+\ReaderUse{proof-prop:endpoint-lifts}{lem:clean-base-change}{\psi_*}
+\ReaderSymbol{proof-prop:endpoint-lifts}{\beta}
+  {Class on the Fano surface}{Element of $H^3(F,\Z)$ modulo torsion}
+  {A class with $p_*\pi^*\beta=\gamma$.}
+  {}
+  {prop:endpoint-lifts}
+\ReaderSymbol{proof-prop:endpoint-lifts}{(-1)^*}
+  {Pullback under inversion}{Automorphism of the cohomology of $J$}
+  {Pullback along the map that sends each point of $J$ to its negative.}
+  {}
+  {prop:endpoint-lifts}
+\ReaderUse{proof-thm:main-lattice}{sec:introduction}{b^*}
+\ReaderUse{proof-thm:main-lattice}{sec:introduction}{L}
+\ReaderUse{proof-thm:main-lattice}{sec:introduction}{\alpha}
+\ReaderUse{proof-thm:main-lattice}{sec:introduction}{\theta}
+\ReaderSymbol{proof-thm:main-lattice}{\im b^*}
+  {Image of the pullback}{Subgroup of $H^3(M,\Z)$}
+  {The classes on $M$ that are pulled back from $J$. In degree three they are the kernel of $e^*$.}
+  {}
+  {proof-thm:main-lattice}
+\ReaderSymbol{proof-thm:main-lattice}{\gamma}
+  {Class on the cubic}{Element of $H^3(X,\Z)$}
+  {An arbitrary class of degree three on $X$.}
+  {}
+  {sec:geometric-glue}
+
+% --- Section 5 ---
+\ReaderUse{sec:duality}{sec:introduction}{J}
+\ReaderUse{sec:duality}{paper-start}{\Z}
+\ReaderUse{proof-thm:main-escape}{paper-start}{M}
+\ReaderUse{proof-thm:main-escape}{thm:main-lattice}{H}
+\ReaderUse{proof-thm:main-escape}{thm:main-lattice}{X}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{\Lambda}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{b_*}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{b^*}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{e^*}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{S}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{E_M}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{y}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{\gamma}
+\ReaderUse{proof-thm:main-escape}{sec:introduction}{\operatorname{tors}}
+\ReaderSymbol{proof-thm:main-escape}{\operatorname{Hom}}
+  {Group of homomorphisms}{Abelian group}
+  {The homomorphisms from the first group to the second. With second group $\Z$ it is the dual.}
+  {}
+  {sec:duality}
+\ReaderSymbol{proof-thm:main-escape}{S^\vee}
+  {Dual of the saturated image}{Free abelian group}
+  {The homomorphisms from $S$ to $\Z$.}
+  {}
+  {sec:duality}
+\ReaderSymbol{proof-thm:main-escape}{\beta}
+  {Class on the cubic}{Element of $H^3(X,\Z)$}
+  {The class to which the exceptional Gysin map $e_*$ is applied.}
+  {}
+  {sec:duality}
+\ReaderSymbol{proof-thm:main-escape}{u}
+  {Class on the blow-up}{Element of $H^3(M,\Z)$}
+  {The argument of a functional on $H^3(M,\Z)$.}
+  {}
+  {sec:duality}
+\ReaderSymbol{proof-thm:main-escape}{w}
+  {Class on the Jacobian}{Element of $\bigwedge^5\Lambda$}
+  {A class in $H^5(J,\Z)$, which is pulled back to $M$.}
+  {}
+  {sec:duality}
+\ReaderSymbol{proof-thm:main-escape}{\rangle_X}
+  {Pairing on the cubic}{Unimodular pairing on $H^3(X,\Z)$}
+  {The integral over $X$ of the product of two classes of degree three.}
+  {}
+  {sec:duality}
+\ReaderSymbol{proof-thm:main-escape}{\rangle_J}
+  {Pairing on the Jacobian}{Unimodular pairing on $\bigwedge^5\Lambda$}
+  {The integral over $J$ of the product of two classes of degree five.}
+  {}
+  {sec:duality}
+
+% --- Section 6 ---
+\ReaderUse{sec:intersection}{paper-start}{\Theta}
+\ReaderUse{sec:intersection}{paper-start}{M}
+\ReaderUse{sec:intersection}{paper-start}{\Z}
+\ReaderSymbol{sec:intersection}{IH}
+  {Intersection cohomology}{Graded group}
+  {The intersection cohomology of $\Theta$ for the middle perversity. The superscript is the degree, and the second argument gives the coefficients, integral or rational.}
+  {}
+  {eq:ih-smooth-locus}
+\ReaderUse{sec:intersection}{thm:main-lattice}{H}
+\ReaderUse{sec:intersection}{sec:introduction}{b_*}
+\ReaderUse{sec:intersection}{sec:introduction}{e^*}
+\ReaderUse{sec:intersection}{proof-lem:link-cohomology}{h}
+\ReaderUse{sec:intersection}{proof-lem:link-cohomology}{\ell}
+\ReaderUse{proof-cor:main-ih}{thm:main-lattice}{X}
+\ReaderUse{proof-cor:main-ih}{sec:introduction}{U}
+\ReaderUse{proof-cor:main-ih}{sec:introduction}{\Z_U}
+\ReaderSymbol{proof-cor:main-ih}{j}
+  {Inclusion of the smooth part}{Open embedding}
+  {The inclusion of $U$ in $\Theta$.}
+  {}
+  {sec:intersection}
+\ReaderSymbol{proof-cor:main-ih}{\bar m}
+  {Middle perversity}{Function of the real codimension}
+  {The traditional middle perversity. At the singular point, of real codimension eight, its value is three.}
+  {}
+  {sec:intersection}
+\ReaderSymbol{proof-cor:main-ih}{\mathcal P_{\bar m}}
+  {Deligne complex}{Object of the derived category of $\Theta$}
+  {The complex whose hypercohomology is the intersection cohomology of $\Theta$, in the convention without a shift.}
+  {}
+  {sec:intersection}
+\ReaderSymbol{proof-cor:main-ih}{\tau_{\leq3}}
+  {Truncation}{Functor on complexes}
+  {It keeps the cohomology sheaves of degree at most three.}
+  {}
+  {sec:intersection}
+\ReaderSymbol{proof-cor:main-ih}{Rj_*}
+  {Derived direct image}{Functor}
+  {The derived pushforward of sheaves from $U$ to $\Theta$.}
+  {}
+  {sec:intersection}
+\ReaderUse{eq:kraemer-decomposition}{paper-start}{R\sigma_*}
+\ReaderSymbol{sec:intersection}{\Q}
+  {Rational numbers}{Field}
+  {The rational numbers, used as coefficients.}
+  {}
+  {eq:kraemer-decomposition}
+\ReaderSymbol{sec:intersection}{\Q_M}
+  {Constant sheaf on the blow-up}{Sheaf on $M$}
+  {The constant sheaf on $M$ with stalk $\Q$. A number in square brackets after it is a shift.}
+  {}
+  {eq:kraemer-decomposition}
+\ReaderSymbol{sec:intersection}{\Q_0}
+  {Rational point sheaf}{Skyscraper sheaf on $\Theta$}
+  {The sheaf with stalk $\Q$ at the singular point and zero elsewhere. A number in square brackets after it is a shift.}
+  {}
+  {eq:kraemer-decomposition}
+\ReaderSymbol{sec:intersection}{\IC_\Theta}
+  {Rational intersection complex}{Perverse sheaf on $\Theta$ over $\Q$}
+  {The intermediate extension to $\Theta$ of the sheaf $\Q_U[4]$.}
+  {}
+  {eq:kraemer-decomposition}
+\ReaderSymbol{sec:intersection}{k}
+  {Cohomological degree}{Integer}
+  {The degree in which the rational cohomology of $M$ is compared with the rational intersection cohomology of $\Theta$.}
+  {}
+  {sec:intersection}
+
+% --- Section 7 ---
+\ReaderUse{sec:integral-decomposition}{paper-start}{\Theta}
+\ReaderUse{sec:integral-decomposition}{thm:main-lattice}{X}
+\ReaderSymbol{sec:integral-decomposition}{H}
+  {Cohomology}{Graded group}
+  {Singular cohomology. The superscript is the degree. A second argument gives the coefficients. Without it they are the integers in the maps between the groups of $X$, and the rational numbers in the sentence on $H^4(U)\to H^4(K)$ after the class $u_4$.}
+  {}
+  {eq:three-intersection-blocks}
+\ReaderUse{sec:integral-decomposition}{paper-start}{\Z}
+\ReaderUse{sec:integral-decomposition}{paper-start}{M}
+\ReaderUse{sec:integral-decomposition}{sec:intersection}{IH}
+\ReaderUse{sec:integral-decomposition}{sec:introduction}{U}
+\ReaderUse{sec:integral-decomposition}{sec:topology}{K}
+\ReaderUse{sec:integral-decomposition}{sec:intersection}{\Q}
+\ReaderUse{sec:integral-decomposition}{proof-lem:link-cohomology}{\ell}
+\ReaderUse{sec:integral-decomposition}{sec:introduction}{\IC_\Theta}
+\ReaderSymbol{sec:integral-decomposition}{\tau}
+  {Local class of order three}{Element of $H^4(K,\Z)$}
+  {The pullback of $\ell$ to the link. It generates the torsion subgroup of $H^4(K,\Z)$.}
+  {}
+  {eq:central-zigzag}
+\ReaderUse{proof-thm:integral-decomposition}{proof-lem:link-cohomology}{h}
+\ReaderUse{proof-thm:integral-decomposition}{sec:introduction}{\mathcal K}
+\ReaderUse{proof-thm:integral-decomposition}{sec:introduction}{\mathcal P}
+\ReaderUse{proof-thm:integral-decomposition}{sec:introduction}{\Z_0}
+\ReaderUse{proof-thm:integral-decomposition}{sec:introduction}{\Z_U}
+\ReaderUse{proof-thm:integral-decomposition}{sec:introduction}{\F_3}
+\ReaderUse{proof-thm:integral-decomposition}{sec:introduction}{{}^pH}
+\ReaderUse{proof-thm:integral-decomposition}{sec:introduction}{\F_{3,0}}
+\ReaderUse{proof-thm:integral-decomposition}{paper-start}{R\sigma_*}
+\ReaderSymbol{proof-thm:integral-decomposition}{i}
+  {Inclusion of the singular point}{Closed embedding}
+  {The inclusion of the point $0$ in $\Theta$.}
+  {}
+  {sec:integral-decomposition}
+\ReaderSymbol{proof-thm:integral-decomposition}{i^*}
+  {Stalk at the singular point}{Functor}
+  {Restriction of a complex on $\Theta$ to the point $0$.}
+  {}
+  {eq:stalk-costalk}
+\ReaderSymbol{proof-thm:integral-decomposition}{i^!}
+  {Costalk at the singular point}{Functor}
+  {Derived sections with support at the point $0$. For the constant sheaf its cohomology is $H^k(\Theta,U;\Z)$. A natural map leads from the costalk to the stalk.}
+  {}
+  {eq:stalk-costalk}
+\ReaderSymbol{proof-thm:integral-decomposition}{R\Gamma}
+  {Cohomology complex}{Complex of abelian groups}
+  {A complex whose cohomology in degree $k$ is $H^k$ of the space with the given coefficients. A number in square brackets after it is a shift.}
+  {}
+  {eq:stalk-costalk}
+\ReaderSymbol{proof-thm:integral-decomposition}{[\mathrm{pt}]}
+  {Class of a point}{Element of $H^6(X,\Z)$}
+  {The generator of the top cohomology of $X$.}
+  {}
+  {eq:three-intersection-blocks}
+\ReaderSymbol{proof-thm:integral-decomposition}{m}
+  {Shift}{Integer}
+  {The number of places by which the point sheaf is shifted.}
+  {}
+  {sec:integral-decomposition}
+\ReaderSymbol{proof-thm:integral-decomposition}{A}
+  {Costalk group in degree zero}{Free module of rank one}
+  {The source of the central map. For $\mathcal P$ it is $\Z h=H^2(X,\Z)$. For $\mathcal P_3$ it is ${}^pH^0(i^!\mathcal P_3)=\F_3$.}
+  {}
+  {eq:central-zigzag}
+\ReaderSymbol{proof-thm:integral-decomposition}{B}
+  {Stalk group in degree zero}{Free module of rank one}
+  {The target of the central map. For $\mathcal P$ it is $\Z\ell=H^4(X,\Z)$. For $\mathcal P_3$ it is ${}^pH^0(i^*\mathcal P_3)=\F_3$.}
+  {}
+  {eq:central-zigzag}
+\ReaderSymbol{proof-thm:integral-decomposition}{p}
+  {Projection of the link}{Circle bundle from $K$ to $X$}
+  {The projection of the unit-circle bundle of $\cO_X(-1)$.}
+  {}
+  {eq:central-zigzag}
+\ReaderSymbol{proof-thm:integral-decomposition}{\Z[1/3]_M}
+  {Constant sheaf with three inverted}{Sheaf on $M$}
+  {The constant sheaf on $M$ with stalk $\Z[1/3]$. A number in square brackets after it is a shift.}
+  {}
+  {eq:localized-decomposition}
+\ReaderSymbol{proof-thm:integral-decomposition}{\Z[1/3]_0}
+  {Point sheaf with three inverted}{Skyscraper sheaf on $\Theta$}
+  {The sheaf with stalk $\Z[1/3]$ at the singular point and zero elsewhere. A number in square brackets after it is a shift.}
+  {}
+  {eq:localized-decomposition}
+\ReaderSymbol{proof-thm:integral-decomposition}{\mathcal P_3}
+  {Middle factor modulo three}{Perverse sheaf over $\F_3$}
+  {$\mathcal P_3=\mathcal P\otimes^{L}_{\Z}\F_3$, the derived reduction of $\mathcal P$.}
+  {}
+  {sec:integral-decomposition}
+\ReaderSymbol{proof-thm:integral-decomposition}{\mathcal P\otimes^{L}_{\Z}\F_3}
+  {Derived reduction modulo three}{Object of the derived category of $\Theta$ over $\F_3$}
+  {The derived tensor product over $\Z$ of the middle factor $\mathcal P$ with $\F_3$.}
+  {}
+  {eq:mod-three-zigzag}
+\ReaderSymbol{proof-thm:integral-decomposition}{\delta}
+  {Point sheaf modulo three}{Skyscraper sheaf on $\Theta$}
+  {$\delta=\F_{3,0}$, with stalk $\F_3$ at the singular point and zero elsewhere.}
+  {}
+  {sec:integral-decomposition}
+\ReaderSymbol{proof-thm:integral-decomposition}{\mathcal Q}
+  {Middle step of the filtration}{Perverse subsheaf of $\mathcal P_3$}
+  {It contains $\delta$ with quotient $\IC_\Theta(\F_3)$, and $\mathcal P_3/\mathcal Q$ is again $\delta$.}
+  {}
+  {sec:integral-decomposition}
+\ReaderUse{proof-cor:modular-rhl}{proof-lem:link-cohomology}{h}
+\ReaderUse{proof-cor:modular-rhl}{proof-thm:integral-decomposition}{[\mathrm{pt}]}
+\ReaderUse{proof-cor:modular-rhl}{sec:introduction}{\mathcal K}
+\ReaderUse{proof-cor:modular-rhl}{sec:introduction}{\eta}
+\ReaderUse{proof-cor:modular-rhl}{sec:introduction}{c_1}
+\ReaderUse{proof-cor:modular-rhl}{sec:introduction}{\mathcal O_M(-X)}
+\ReaderUse{proof-cor:modular-rhl}{sec:introduction}{{}^pH}
+\ReaderUse{passage:link-class}{sec:geometric-glue}{F}
+\ReaderUse{passage:link-class}{sec:geometric-glue}{\mu}
+\ReaderUse{passage:link-class}{lem:clean-base-change}{q_*}
+\ReaderSymbol{passage:link-class}{[\mathrm{pt}]}
+  {Class of a point}{Element of $H^4(F,\Z)$}
+  {The generator of the top cohomology of the Fano surface $F$.}
+  {}
+  {passage:link-class}
+\ReaderSymbol{passage:link-class}{T}
+  {Point class on the first factor}{Element of $H^4(F\times F,\Z)$}
+  {$T=[\mathrm{pt}]\otimes1$, the class of the surface $\{\mathrm{pt}\}\times F$ in $F\times F$.}
+  {}
+  {passage:link-class}
+\ReaderSymbol{passage:link-class}{u_4}
+  {Fano class of degree four}{Element of $H^4(M,\Z)$}
+  {$u_4=q_*\mu^*T$. It restricts to $\ell$ on $X$ and has pushforward $\theta^{[3]}$ in $J$.}
+  {}
+  {passage:link-class}
+\ReaderUse{sec:integral-decomposition}{sec:introduction}{J}
+\ReaderUse{eq:degree-four-fano-lift}{sec:introduction}{e^*}
+\ReaderUse{eq:degree-four-fano-lift}{sec:introduction}{b_*}
+\ReaderUse{eq:degree-four-fano-lift}{sec:geometric-glue}{[F]}
+\ReaderUse{eq:degree-four-fano-lift}{sec:introduction}{\theta^{[r]}}
+\ReaderSymbol{sec:integral-decomposition}{\Z_\Theta}
+  {Constant sheaf on the theta divisor}{Sheaf on $\Theta$}
+  {The constant sheaf on $\Theta$ with stalk $\Z$. A number in square brackets after it is a shift.}
+  {}
+  {sec:integral-decomposition}
+\ReaderUse{eq:ordinary-equals-intersection-above-middle}{sec:introduction}{k}

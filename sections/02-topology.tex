@@ -1,4 +1,4 @@
-\section{The topology of the resolution}\label{sec:topology}
+\section{The topology of the resolution}\label{sec:topology}\ReaderPartOf{thm:main-lattice}
 
 Set \(U=\Theta\setminus\{0\}=M\setminus X\), and let \(K\) be the link of
 the singular point.  Since the blow-up is an isomorphism away from \(X\), a
@@ -36,9 +36,9 @@ gives
  H^3(\Theta,\Z)\cong H^3(J,\Z)=\bigwedge^3\Lambda;
 \end{equation}
 one may use the relative homotopy form of stratified Morse theory
-\cite[Part~II, \S1.2]{GoreskyMacPherson}.
+\cite[Part~II, \S1.2]{GoreskyMacPherson}.\ReaderCites{GoreskyMacPherson}
 
-\begin{proposition}\label{prop:topological-exact}
+\begin{proposition}\label{prop:topological-exact}\uses{eq:main-exact}
 The maps \(b^*\) and \(e^*\) give the exact sequence
 \eqref{eq:main-exact}.
 \end{proposition}
@@ -69,7 +69,7 @@ Surjectivity of \(e^*\) will follow in
 Proposition~\ref{prop:endpoint-lifts} from the universal-line
 correspondence.  Since its target is free, the resulting exact sequence
 splits abstractly.  It also proves that \(H^3(M,\Z)\) is free of rank
-\(120+10=130\).
+\(120+10=130\).\uses{lem:link-cohomology,eq:weak-lefschetz,eq:theta-pair,prop:endpoint-lifts}
 \end{proof}
 
 The argument deliberately postpones surjectivity.  Local topology reduces

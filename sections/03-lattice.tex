@@ -1,4 +1,4 @@
-\section{The integral Lefschetz defect}\label{sec:lattice}
+\section{The integral Lefschetz defect}\label{sec:lattice}\ReaderPartOf{thm:main-lattice}\ReaderCites{FaulknerMiller}
 
 We first work with a unimodular symplectic lattice \(\Lambda\) of rank
 \(2g\), \(g\geq4\), and polarization \(\theta\).  This isolates the only
@@ -12,7 +12,7 @@ For
 \]
 one has
 \begin{equation}\label{eq:general-saturation}
- \Sat(\im L_3)=im L_3+\theta^{[2]}\wedge\Lambda.
+ \Sat(\im L_3)=\im L_3+\theta^{[2]}\wedge\Lambda.
 \end{equation}
 Moreover
 \begin{equation}\label{eq:tau-isomorphism}
@@ -39,7 +39,7 @@ write \(u_A\) for their product.  For \(T\cap A=\varnothing\), put
 These are integral direct-sum blocks; no rational primitive decomposition is
 being used.
 
-In degree three there are two cases.  If \(|A|=3\), then \(T\) is empty,
+\ReaderScope{passage:graph}{Incidence block}In degree three there are two cases.  If \(|A|=3\), then \(T\) is empty,
 and \eqref{eq:up-incidence} sends one basis vector to an all-ones vector.
 Its image is primitive.  If \(|A|=1\), then \(|T|=1\), and the block is the
 unsigned vertex--edge incidence map of the complete graph on
@@ -61,7 +61,7 @@ with \(\{1,k\}\), \(4\leq k\leq n\), give an \(n\)-minor of determinant
 \end{equation}
 The order-two class is represented by the sum of all edge vectors: twice
 that vector is the sum of all vertex columns, while the triangle equations
-show that it is not itself in the image.
+show that it is not itself in the image.\ReaderScopeEnd
 
 There is one such block for each of the \(2g\) choices of a singleton
 basis vector.  Since
@@ -76,7 +76,7 @@ exhaust the saturation defect and prove \eqref{eq:general-saturation} and
 
 Although the calculation used a basis, \(\tau\) is defined by the
 polarization and its integral divided square.  It therefore commutes with
-every element of \(\operatorname{Sp}(\Lambda,\theta)\).
+every element of \(\operatorname{Sp}(\Lambda,\theta)\).\uses{eq:up-incidence,eq:complete-graph-smith}
 \end{proof}
 
 For \(g=5\), the domain has rank \(\binom{10}{3}=120\).  Theorem
